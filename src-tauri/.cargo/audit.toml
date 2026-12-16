@@ -2,4 +2,17 @@
 # Ablaufbedingung. Die Liste soll kurz bleiben.
 
 [advisories]
-ignore = []
+# zip (4.x über tauri-plugin-updater, 6.x über epub-builder, 8.x über docx-rs):
+# Alle Meldungen betreffen das Lesen/Entpacken. Der Export schreibt nur, und der
+# Updater prüft vor dem Entpacken die Signatur. Behoben ab zip 9.0.5 — streichen,
+# sobald die drei Pakete darauf umgestiegen sind.
+ignore = [
+    "RUSTSEC-2026-0367",
+    "RUSTSEC-2026-0368",
+    "RUSTSEC-2026-0369",
+    "RUSTSEC-2026-0429",
+    "RUSTSEC-2026-0545",
+    "RUSTSEC-2026-0546",
+    "RUSTSEC-2026-0547",
+    "RUSTSEC-2026-0548",
+]
