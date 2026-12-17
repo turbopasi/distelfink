@@ -10,6 +10,18 @@ ohne passenden Abschnitt bricht der Release-Workflow ab.
 Die Versionierung folgt der üblichen Lesart für 0.x: Die mittlere Zahl steigt
 bei neuen Funktionen, die letzte bei Fehlerbehebungen.
 
+## 0.17.1 — 2026-12-17
+
+Ein Wartungs-Update: Distelfink nutzt aktualisierte Bibliotheken, für die
+Sicherheitsmeldungen vorlagen. An der Bedienung ändert sich nichts.
+
+### Geändert
+
+- **Technische Grundlage aktualisiert.** Unter anderem die Bibliotheken für
+  verschlüsselte Verbindungen, für die Datenbank (SQLite) und für das
+  Einlesen von Markdown.
+- Die Lizenzhinweise der verwendeten Bibliotheken sind auf dem neuen Stand.
+
 ## 0.17.0 — 2026-10-14
 
 Personen und Orte bekommen einen übersichtlicheren Kopf: ein großes Bild,
