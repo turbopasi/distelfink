@@ -426,7 +426,7 @@ SOFTWARE.
 | chrono | 0.4.45 | Rust-Crate | MIT OR Apache-2.0 |
 | color_quant | 1.1.0 | Rust-Crate | MIT |
 | concurrent-queue | 2.5.0 | Rust-Crate | Apache-2.0 OR MIT |
-| cookie | 0.18.2 | Rust-Crate | MIT OR Apache-2.0 |
+| cookie | 0.18.4 | Rust-Crate | MIT OR Apache-2.0 |
 | cpufeatures | 0.2.17 | Rust-Crate | MIT OR Apache-2.0 |
 | crc32fast | 1.5.1 | Rust-Crate | MIT OR Apache-2.0 |
 | crossbeam-channel | 0.5.16 | Rust-Crate | MIT OR Apache-2.0 |
@@ -484,7 +484,7 @@ SOFTWARE.
 | fnv | 1.0.7 | Rust-Crate | Apache-2.0  OR  MIT |
 | foldhash | 0.2.0 | Rust-Crate | Zlib |
 | font-types | 0.11.3 | Rust-Crate | MIT OR Apache-2.0 |
-| form_urlencoded | 1.2.2 | Rust-Crate | MIT OR Apache-2.0 |
+| form_urlencoded | 1.2.3 | Rust-Crate | MIT OR Apache-2.0 |
 | futures-channel | 0.3.34 | Rust-Crate | MIT OR Apache-2.0 |
 | futures-core | 0.3.34 | Rust-Crate | MIT OR Apache-2.0 |
 | futures-executor | 0.3.34 | Rust-Crate | MIT OR Apache-2.0 |
@@ -571,15 +571,15 @@ SOFTWARE.
 | libdbus-sys | 0.2.7 | Rust-Crate | Apache-2.0 OR MIT |
 | libgit2-sys | 0.18.8+1.9.7 | Rust-Crate | MIT OR Apache-2.0 |
 | libloading | 0.7.4 | Rust-Crate | ISC |
-| libsqlite3-sys | 0.38.2 | Rust-Crate | MIT |
-| libz-sys | 1.1.29 | Rust-Crate | MIT OR Apache-2.0 |
-| linkify-it | 5.0.2 | npm-Paket | MIT |
+| libsqlite3-sys | 0.39.1 | Rust-Crate | MIT |
+| libz-sys | 1.1.33 | Rust-Crate | MIT OR Apache-2.0 |
+| linkify-it | 5.0.4 | npm-Paket | MIT |
 | linkifyjs | 4.3.3 | npm-Paket | MIT |
 | linux-raw-sys | 0.12.1 | Rust-Crate | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
 | litemap | 0.8.3 | Rust-Crate | Unicode-3.0 |
 | lock_api | 0.4.14 | Rust-Crate | MIT OR Apache-2.0 |
 | log | 0.4.34 | Rust-Crate | MIT OR Apache-2.0 |
-| markdown-it | 14.3.1 | npm-Paket | MIT |
+| markdown-it | 14.3.4 | npm-Paket | MIT |
 | markdown-it-task-lists | 2.1.1 | npm-Paket | ISC |
 | markup5ever | 0.39.0 | Rust-Crate | MIT OR Apache-2.0 |
 | mdurl | 2.1.0 | npm-Paket | MIT |
@@ -641,7 +641,7 @@ SOFTWARE.
 | prosemirror-tables | 1.8.5 | npm-Paket | MIT |
 | prosemirror-transform | 1.12.0 | npm-Paket | MIT |
 | prosemirror-view | 1.42.3 | npm-Paket | MIT |
-| pulldown-cmark | 0.13.4 | Rust-Crate | MIT |
+| pulldown-cmark | 0.13.6 | Rust-Crate | MIT |
 | punycode.js | 2.3.1 | npm-Paket | MIT |
 | pxfm | 0.1.30 | Rust-Crate | BSD-3-Clause OR Apache-2.0 |
 | quick-error | 2.0.1 | Rust-Crate | MIT OR Apache-2.0 |
@@ -660,14 +660,14 @@ SOFTWARE.
 | rfd | 0.16.0 | Rust-Crate | MIT |
 | ring | 0.17.14 | Rust-Crate | Apache-2.0 AND ISC |
 | rope-sequence | 1.3.4 | npm-Paket | MIT |
-| rusqlite | 0.40.2 | Rust-Crate | MIT |
+| rusqlite | 0.41.1 | Rust-Crate | MIT |
 | rustc-hash | 2.1.3 | Rust-Crate | Apache-2.0 OR MIT |
-| rustix | 1.1.4 | Rust-Crate | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
-| rustls | 0.23.45 | Rust-Crate | Apache-2.0 OR ISC OR MIT |
+| rustix | 1.1.6 | Rust-Crate | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
+| rustls | 0.23.49 | Rust-Crate | Apache-2.0 OR ISC OR MIT |
 | rustls-native-certs | 0.8.4 | Rust-Crate | Apache-2.0 OR ISC OR MIT |
 | rustls-pki-types | 1.15.1 | Rust-Crate | MIT OR Apache-2.0 |
 | rustls-platform-verifier | 0.7.0 | Rust-Crate | MIT OR Apache-2.0 |
-| rustls-webpki | 0.103.15 | Rust-Crate | ISC |
+| rustls-webpki | 0.103.17 | Rust-Crate | ISC |
 | ryu | 1.0.23 | Rust-Crate | Apache-2.0 OR BSL-1.0 |
 | same-file | 1.0.6 | Rust-Crate | Unlicense OR MIT |
 | scheduler | 0.28.0 | npm-Paket | MIT |
@@ -678,11 +678,11 @@ SOFTWARE.
 | scopeguard | 1.2.0 | Rust-Crate | MIT OR Apache-2.0 |
 | selectors | 0.38.0 | Rust-Crate | MPL-2.0 |
 | semver | 1.0.28 | Rust-Crate | MIT OR Apache-2.0 |
-| serde | 1.0.229 | Rust-Crate | MIT OR Apache-2.0 |
-| serde_core | 1.0.229 | Rust-Crate | MIT OR Apache-2.0 |
-| serde_derive | 1.0.229 | Rust-Crate | MIT OR Apache-2.0 |
+| serde | 1.0.230 | Rust-Crate | MIT OR Apache-2.0 |
+| serde_core | 1.0.230 | Rust-Crate | MIT OR Apache-2.0 |
+| serde_derive | 1.0.230 | Rust-Crate | MIT OR Apache-2.0 |
 | serde_derive_internals | 0.29.1 | Rust-Crate | MIT OR Apache-2.0 |
-| serde_json | 1.0.151 | Rust-Crate | MIT OR Apache-2.0 |
+| serde_json | 1.0.157 | Rust-Crate | MIT OR Apache-2.0 |
 | serde_repr | 0.1.21 | Rust-Crate | MIT OR Apache-2.0 |
 | serde_spanned | 0.6.9 | Rust-Crate | MIT OR Apache-2.0 |
 | serde_spanned | 1.1.1 | Rust-Crate | MIT OR Apache-2.0 |
@@ -742,7 +742,7 @@ SOFTWARE.
 | tinyvec | 1.12.0 | Rust-Crate | Zlib OR Apache-2.0 OR MIT |
 | tinyvec_macros | 0.1.1 | Rust-Crate | MIT OR Apache-2.0 OR Zlib |
 | tiptap-markdown | 0.9.0 | npm-Paket | MIT |
-| tokio | 1.53.1 | Rust-Crate | MIT |
+| tokio | 1.54.2 | Rust-Crate | MIT |
 | tokio-rustls | 0.26.4 | Rust-Crate | MIT OR Apache-2.0 |
 | tokio-util | 0.7.19 | Rust-Crate | MIT |
 | toml | 1.1.4+spec-1.1.0 | Rust-Crate | MIT OR Apache-2.0 |
@@ -772,7 +772,7 @@ SOFTWARE.
 | unicode-width | 0.2.2 | Rust-Crate | MIT OR Apache-2.0 |
 | untrusted | 0.9.0 | Rust-Crate | ISC |
 | upon | 0.10.0 | Rust-Crate | MIT OR Apache-2.0 |
-| url | 2.5.8 | Rust-Crate | MIT OR Apache-2.0 |
+| url | 2.5.9 | Rust-Crate | MIT OR Apache-2.0 |
 | urlpattern | 0.6.0 | Rust-Crate | MIT |
 | use-sync-external-store | 1.6.0 | npm-Paket | MIT |
 | utf8_iter | 1.0.4 | Rust-Crate | Apache-2.0 OR MIT |
@@ -1588,11 +1588,11 @@ Gilt für:
 - ref-cast-impl 1.0.27 — MIT OR Apache-2.0
 - rustc-hash 2.1.3 — Apache-2.0 OR MIT
 - semver 1.0.28 — MIT OR Apache-2.0
-- serde 1.0.229 — MIT OR Apache-2.0
-- serde_core 1.0.229 — MIT OR Apache-2.0
-- serde_derive 1.0.229 — MIT OR Apache-2.0
+- serde 1.0.230 — MIT OR Apache-2.0
+- serde_core 1.0.230 — MIT OR Apache-2.0
+- serde_derive 1.0.230 — MIT OR Apache-2.0
 - serde_derive_internals 0.29.1 — MIT OR Apache-2.0
-- serde_json 1.0.151 — MIT OR Apache-2.0
+- serde_json 1.0.157 — MIT OR Apache-2.0
 - serde_repr 0.1.21 — MIT OR Apache-2.0
 - serde-untagged 0.1.9 — MIT OR Apache-2.0
 - syn 2.0.119 — MIT OR Apache-2.0
@@ -5628,7 +5628,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### cookie 0.18.2 — MIT OR Apache-2.0
+### cookie 0.18.4 — MIT OR Apache-2.0
 
 ```text
 Apache License
@@ -13003,7 +13003,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### form_urlencoded 1.2.2 — MIT OR Apache-2.0
+### form_urlencoded 1.2.3 — MIT OR Apache-2.0
 
 ```text
 Apache License
@@ -16382,7 +16382,7 @@ THE SOFTWARE.
 Gilt für:
 
 - hyper-rustls 0.27.9 — Apache-2.0 OR ISC OR MIT
-- rustls 0.23.45 — Apache-2.0 OR ISC OR MIT
+- rustls 0.23.49 — Apache-2.0 OR ISC OR MIT
 
 ```text
 Apache License
@@ -17020,7 +17020,7 @@ Gilt für:
 
 - idna 1.1.0 — MIT OR Apache-2.0
 - percent-encoding 2.3.2 — MIT OR Apache-2.0
-- url 2.5.8 — MIT OR Apache-2.0
+- url 2.5.9 — MIT OR Apache-2.0
 
 ```text
 Apache License
@@ -19447,8 +19447,8 @@ THIS SOFTWARE.
 
 Gilt für:
 
-- libsqlite3-sys 0.38.2 — MIT
-- rusqlite 0.40.2 — MIT
+- libsqlite3-sys 0.39.1 — MIT
+- rusqlite 0.41.1 — MIT
 
 ```text
 Copyright (c) 2014 The rusqlite developers
@@ -19472,7 +19472,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### libz-sys 1.1.29 — MIT OR Apache-2.0
+### libz-sys 1.1.33 — MIT OR Apache-2.0
 
 ```text
 Apache License
@@ -19707,7 +19707,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### linkify-it 5.0.2 — MIT
+### linkify-it 5.0.4 — MIT
 
 ```text
 Copyright (c) 2015 Vitaly Puzrin.
@@ -20483,7 +20483,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### markdown-it 14.3.1 — MIT
+### markdown-it 14.3.4 — MIT
 
 ```text
 Copyright (c) 2014 Vitaly Puzrin, Alex Kocharin.
@@ -23863,7 +23863,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### pulldown-cmark 0.13.4 — MIT
+### pulldown-cmark 0.13.6 — MIT
 
 ```text
 The MIT License
@@ -25009,7 +25009,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### rustix 1.1.4 — Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+### rustix 1.1.6 — Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
 
 ```text
 Apache License
@@ -26222,7 +26222,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### rustls-webpki 0.103.15 — ISC
+### rustls-webpki 0.103.17 — ISC
 
 ```text
 Except as otherwise noted, this project is licensed under the following
@@ -32147,7 +32147,7 @@ SOFTWARE.
 
 Gilt für:
 
-- tokio 1.53.1 — MIT
+- tokio 1.54.2 — MIT
 - tokio-util 0.7.19 — MIT
 
 ```text
